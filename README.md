@@ -1,4 +1,4 @@
-# srezai-ru
+# СрезAI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,11 +66,11 @@
 
 СрезAI – поисковый API для ИИ‑агентов, предоставляющий живой веб‑поиск по русскоязычному интернету (Рунету), возможность рендеринга страниц браузером и выдачу чистого Markdown или JSON, что упрощает построение RAG‑проектов и цепочек запросов для больших языковых моделей. Сервис поддерживает REST‑API, Model Context Protocol (MCP), CLI‑инструменты и готовые скиллы, а также предлагает функции поиска изображений, извлечения данных по JSON‑схемам, проверки фактов и глубоких исследований. Компания ориентирована на российский рынок, но предоставляет интерфейсы на английском и русском языках.
 
-**Areas:** Company · Search · AI · API · Russia
+**Areas:** Company · Search · Artificial Intelligence · Russia
 
-## srezai-ru on APIs.io
+## СрезAI on APIs.io
 
-Everything profiled for srezai-ru is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/srezai-ru/](https://apis.io/providers/srezai-ru/)** — or go straight to one of the APIs or properties below.
+Everything profiled for СрезAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/srezai-ru/](https://apis.io/providers/srezai-ru/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (2)
 
@@ -80,6 +80,12 @@ Everything profiled for srezai-ru is published on APIs.io rather than in this re
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [srezai-ru-mcp.yml](https://apis.io/servers/srezai-ru/srezai-ru-mcp-yml/)
 
 #### JSON Schema (6)
 
@@ -102,32 +108,32 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [srezai-ru API Rules](https://apis.io/rules/srezai-ru/srezai-ru-rules/)
+- [СрезAI API Rules](https://apis.io/rules/srezai-ru/srezai-ru-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Srezai Ru Authentication](https://apis.io/security/srezai-ru/srezai-ru-authentication/)
-- [Srezai Ru Domain Security](https://apis.io/security/srezai-ru/srezai-ru-domain-security/)
+- [СрезAI Authentication](https://apis.io/security/srezai-ru/srezai-ru-authentication/)
+- [СрезAI Domain Security](https://apis.io/security/srezai-ru/srezai-ru-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Srezai Ru Scopes](https://apis.io/scopes/srezai-ru/srezai-ru-scopes/)
+- [СрезAI Scopes](https://apis.io/scopes/srezai-ru/srezai-ru-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Srezai Ru Plans Pricing](https://apis.io/plans/srezai-ru/srezai-ru-plans-pricing/)
+- [СрезAI Plans Pricing](https://apis.io/plans/srezai-ru/srezai-ru-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Srezai Ru Rate Limits](https://apis.io/rate-limits/srezai-ru/srezai-ru-rate-limits/)
+- [СрезAI Rate Limits](https://apis.io/rate-limits/srezai-ru/srezai-ru-rate-limits/)
 
 ## Where to find this API
 
@@ -136,6 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://srezai.ru/)
 - [Documentation](https://srezai.ru/docs)
 - [Getting started](https://srezai.ru/docs/quickstart)
+- [API reference](https://srezai.ru/docs)
 - [Pricing](https://srezai.ru/pricing)
 - [Support](https://srezai.ru/support)
 - [Blog](https://srezai.ru/blog)
@@ -145,18 +152,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.5** — strong · rubric 0.25.0 · scored 2026-10-31
+**Kin Score 42.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
-| Contract quality | 53.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 33.7 |
+| Discoverability | 58.3 |
+| Contract quality | 27.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 50.5 |
+| Access clarity | 53.2 |
 
-**Agent readiness 38.6** — agent-ready
+**Agent readiness 38.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -181,8 +188,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/srezai-ru/](https://apis.io/providers/srezai-ru/).
 
@@ -190,7 +202,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for srezai-ru: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for СрезAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
